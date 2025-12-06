@@ -12,7 +12,7 @@ body {
     background: #111827;
     padding: 40px;
     border-radius: 12px;
-    width: 420px;
+    width: 440px;
     text-align: left;
 }
 
@@ -31,6 +31,15 @@ p {
     margin-bottom: 20px;
 }
 
+input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border: none;
+}
+
 button {
     background: #4ADE80;
     color: #fff;
@@ -45,14 +54,6 @@ button:hover {
     opacity: 0.9;
 }
 
-#lengthInput {
-    width: 100%;
-    padding: 10px;
-    margin-bottom: 15px;
-    border-radius: 6px;
-    border: none;
-}
-
 .divider {
     height: 1px;
     background: #374151;
@@ -64,14 +65,25 @@ button:hover {
     justify-content: space-between;
 }
 
-.passBox {
+.pass-section {
     width: 48%;
+    text-align: center;
+}
+
+.passBox {
     background: #1F2937;
     color: #4ADE80;
     padding: 12px;
     border-radius: 6px;
-    font-weight: bold;
-    text-align: center;
     min-height: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
     font-size: 16px;
 }
+
+.copyBtn {
+    width: 100%;
+    padding: 8px;
+    background: #2563EB;
+}
+

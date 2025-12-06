@@ -5,33 +5,42 @@ const characters = [
     "~","`","!","@","#","$","%","^","&","*","(",")","_","-","+","=","{","[","}","]",",","|",":",";","<",">",".","?","/"
 ];
 
-let pass1 = document.getElementById("pass1");
-let pass2 = document.getElementById("pass2");
-let lengthInput = document.getElementById("lengthInput");
-
 function randomChar() {
     return characters[Math.floor(Math.random() * characters.length)];
 }
 
-function generatePassword(length) {
+function generatePassword(len) {
     let pwd = "";
-    for (let i = 0; i < length; i++) {
+    for (let i = 0; i < len; i++) {
         pwd += randomChar();
     }
     return pwd;
 }
 
 function generatePasswords() {
-    let length = Number(lengthInput.value);
+    let length = Number(document.getElementById("lengthInput").value);
 
     if (length < 4 || length > 30 || isNaN(length)) {
-        alert("Enter a length between 4 and 30!");
+        alert("Enter a password length between 4 and 30!");
         return;
     }
 
-    pass1.textContent = generatePassword(length);
-    pass2.textContent = generatePassword(length);
+    document.getElementById("pass1").textContent = generatePassword(length);
+    document.getElementById("pass2").textContent = generatePassword(length);
 }
+
+function copyPassword(id) {
+    let text = document.getElementById(id).textContent;
+
+    if (!text) {
+        alert("Generate a password first!");
+        return;
+    }
+
+    navigator.clipboard.writeText(text);
+    alert("Copied: " + text);
+}
+
 
 
 

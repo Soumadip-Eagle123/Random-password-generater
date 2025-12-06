@@ -15,15 +15,22 @@
 
     <button onclick="generatePasswords()">Generate passwords</button>
 
-
     <div class="divider"></div>
 
     <div class="passwords">
-        <div id="pass1" class="passBox"></div>
-        <div id="pass2" class="passBox"></div>
+        <div class="pass-section">
+            <div id="pass1" class="passBox"></div>
+            <button class="copyBtn" onclick="copyPassword('pass1')">Copy</button>
+        </div>
+
+        <div class="pass-section">
+            <div id="pass2" class="passBox"></div>
+            <button class="copyBtn" onclick="copyPassword('pass2')">Copy</button>
+        </div>
     </div>
 </div>
 
 <script src="index.js"></script>
 </body>
 </html>
+
